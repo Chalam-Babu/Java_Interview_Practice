@@ -1,7 +1,9 @@
 /*
  * Question: Count the number of even and odd elements in an array.
  * Sample Input: n = 6, elements = 1 2 3 4 5 6
- * Expected Output: Even count = 3, Odd count = 3
+ * Expected Output: 
+ *               Even count = 3,
+ *               Odd count = 3
  */
 
 import java.util.Scanner;

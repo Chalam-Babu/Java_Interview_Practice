@@ -1,5 +1,5 @@
 /*
- * Question: Find common elements between two arrays.
+ * Question : Find common elements between two arrays.
  * Sample Input: arr1 = {1 2 3 4 5}, arr2 = {3 4 5 6 7}
  * Expected Output: Common elements: 3 4 5
  */

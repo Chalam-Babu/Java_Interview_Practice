@@ -1,5 +1,5 @@
 /*
- * Question: Calculate the average of all elements in an array.
+ * Question: Calculate the average of all elements
  * Sample Input: n = 5, elements = 10 20 30 40 50
  * Expected Output: Average of array elements = 30.0
  */
